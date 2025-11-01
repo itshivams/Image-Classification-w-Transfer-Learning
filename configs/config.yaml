@@ -1,0 +1,23 @@
+project_name: image-classifier
+seed: 42
+
+data:
+  train_dir: data/train
+  val_dir: data/val
+  img_size: [224, 224]
+  batch_size: 32
+  autotune: true
+
+model:
+  base: EfficientNetB0
+  weights: imagenet
+  trainable_layers: 10
+  dropout: 0.3
+  num_classes: null 
+
+training:
+  epochs: 10
+  lr: 1e-4
+  output_dir: outputs
+  checkpoint_freq: 1
+  save_best_only: true

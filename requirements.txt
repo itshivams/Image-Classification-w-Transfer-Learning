@@ -1,0 +1,15 @@
+# Core
+tensorflow>=2.12
+opencv-python-headless>=4.7
+fastapi>=0.95
+uvicorn[standard]>=0.22
+python-multipart
+pydantic
+pyyaml
+tqdm
+pytest
+gunicorn
+uvloop
+httptools
+numpy
+scikit-learn
